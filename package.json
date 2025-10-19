@@ -1,0 +1,53 @@
+{
+  "name": "nanoleaf-controller",
+  "version": "1.0.0",
+  "description": "TypeScript library for controlling Nanoleaf Elements with automatic device discovery and sensor input support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "setup": "ts-node src/cli/setup.ts",
+    "discover": "ts-node src/cli/discover.ts",
+    "example": "ts-node examples/basic-control.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/osakana9114/nanoleaf-controller.git"
+  },
+  "bugs": {
+    "url": "https://github.com/osakana9114/nanoleaf-controller/issues"
+  },
+  "homepage": "https://github.com/osakana9114/nanoleaf-controller#readme",
+  "keywords": [
+    "nanoleaf",
+    "nanoleaf-api",
+    "smart-home",
+    "iot",
+    "lighting",
+    "home-automation",
+    "mdns",
+    "device-discovery",
+    "sensor-control",
+    "typescript"
+  ],
+  "author": "osakana9114",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "@types/bonjour": "^3.5.0",
+    "@types/node": "^20.0.0",
+    "@types/prompts": "^2.4.9",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bonjour-service": "^1.2.0",
+    "chalk": "^4.1.2",
+    "prompts": "^2.4.2"
+  }
+}
